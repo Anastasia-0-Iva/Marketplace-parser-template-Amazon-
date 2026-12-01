@@ -1,0 +1,22 @@
+[project]
+name = "marketplace-parser-template"
+version = "0.1.0"
+description = "A page parser for the Amazon platform and extraction of product cards from HTML (template)"
+authors = [
+    {name = "Anastasia Ivanova"}
+]
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "requests",
+    "beautifulsoup4",
+    "pandas",
+    "openpyxl",
+    "curl_cffi",
+    "fake-useragent"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
